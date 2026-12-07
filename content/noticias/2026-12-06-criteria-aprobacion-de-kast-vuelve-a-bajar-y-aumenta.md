@@ -5,6 +5,6 @@ tag: gabinete
 excerpt: "Criteria: Aprobación de Kast vuelve a bajar y aumenta decepción para concretar “cambio radical”"
 source: "https://www.elmostrador.cl/noticias/pais/2026/12/06/criteria-aprobacion-de-kast-vuelve-a-bajar-y-aumenta-decepcion-para-concretar-cambio-radical/"
 source_title: "Criteria: Aprobación de Kast vuelve a bajar y aumenta decepción para concretar “cambio radical”"
-published: false
+published: true
 auto_publish_at: 2026-12-07T18:44:29Z
 ---
