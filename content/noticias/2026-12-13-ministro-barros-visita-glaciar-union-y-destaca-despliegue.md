@@ -5,6 +5,6 @@ tag: gabinete
 excerpt: "Barros visitó la estación Glaciar Unión, saludó a la dotación y destacó una estación meteorológica nueva. Por fin una medición que no viene en caída."
 source: "https://www.latercera.com/nacional/noticia/ministro-barros-visita-glaciar-union-y-destaca-despliegue-cientifico-militar-de-chile-en-la-antartica/"
 source_title: "Ministro Barros visita Glaciar Unión y destaca despliegue científico-militar de Chile en la Antártica"
-published: false
+published: true
 auto_publish_at: 2026-12-15T01:54:53Z
 ---
